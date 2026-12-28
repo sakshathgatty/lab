@@ -1,0 +1,361 @@
+======================================== 
+Started: Fri 12/18/2026 15:06:42.82 
+INFO:waitress:Serving on http://0.0.0.0:8010
+======================================== 
+Started: Fri 12/18/2026 15:10:39.14 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+======================================== 
+Started: Fri 12/18/2026 15:18:54.33 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 4
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:django.request:Not Found: /favicon.ico
+ERROR:labmanager.views:Excel sync failed for certificate AF-116444
+Traceback (most recent call last):
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\win32com\client\dynamic.py", line 81, in _GetGoodDispatch
+    IDispatch = pythoncom.connect(IDispatch)
+pywintypes.com_error: (-2147221005, 'Invalid class string', None, None)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\views.py", line 483, in _sync_certificate_to_excel
+    export_certificate_to_excel(certificate)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\excel_export.py", line 310, in export_certificate_to_excel
+    excel_app = win32com.client.Dispatch(
+        "Excel.Application"
+    )
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\win32com\client\__init__.py", line 116, in Dispatch
+    dispatch, userName = dynamic._GetGoodDispatchAndUserName(dispatch, userName, clsctx)
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\win32com\client\dynamic.py", line 101, in _GetGoodDispatchAndUserName
+    return (_GetGoodDispatch(IDispatch, clsctx), userName)
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\win32com\client\dynamic.py", line 83, in _GetGoodDispatch
+    IDispatch = pythoncom.CoCreateInstance(
+        IDispatch, None, clsctx, pythoncom.IID_IDispatch
+    )
+pywintypes.com_error: (-2147221005, 'Invalid class string', None, None)
+WARNING:django.request:Not Found: /jobs/30/edit/
+WARNING:django.request:Not Found: /jobs/30/
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+^C======================================== 
+Started: Sat 12/19/2026 13:02:43.70 
+INFO:waitress:Serving on http://0.0.0.0:8010
+^C======================================== 
+Started: Sat 12/19/2026 14:41:19.78 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+^C======================================== 
+Started: Wed 12/23/2026  9:45:40.04 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /jobs/new/accutech-logo.png
+^C======================================== 
+Started: Wed 12/23/2026 10:00:28.05 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+^C======================================== 
+Started: Wed 12/23/2026 12:23:12.10 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+^C======================================== 
+Started: Wed 12/23/2026 12:58:58.37 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+^C======================================== 
+Started: Wed 12/23/2026 15:26:59.28 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+^C======================================== 
+Started: Wed 12/23/2026 16:04:27.14 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+ERROR:django.request:Internal Server Error: /jobs/31/edit/
+Traceback (most recent call last):
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 60, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 60, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\views.py", line 493, in job_edit
+    save_to_documents(job, review)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\contract_pdf.py", line 88, in save_to_documents
+    document.file.save(f"Contract_Review_{job.job_number}.pdf", ContentFile(build_pdf(review)), save=True)
+                                                                            ~~~~~~~~~^^^^^^^^
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\contract_pdf.py", line 20, in build_pdf
+    data = review.data
+           ^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'data'
+ERROR:django.request:Internal Server Error: /jobs/31/edit/
+Traceback (most recent call last):
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 60, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 60, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\views.py", line 493, in job_edit
+    save_to_documents(job, review)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\contract_pdf.py", line 88, in save_to_documents
+    document.file.save(f"Contract_Review_{job.job_number}.pdf", ContentFile(build_pdf(review)), save=True)
+                                                                            ~~~~~~~~~^^^^^^^^
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\contract_pdf.py", line 20, in build_pdf
+    data = review.data
+           ^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'data'
+WARNING:django.request:Not Found: /favicon.ico
+ERROR:django.request:Internal Server Error: /jobs/32/edit/
+Traceback (most recent call last):
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 60, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 60, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\views.py", line 493, in job_edit
+    save_to_documents(job, review)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\contract_pdf.py", line 88, in save_to_documents
+    document.file.save(f"Contract_Review_{job.job_number}.pdf", ContentFile(build_pdf(review)), save=True)
+                                                                            ~~~~~~~~~^^^^^^^^
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\contract_pdf.py", line 20, in build_pdf
+    data = review.data
+           ^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'data'
+WARNING:django.request:Not Found: /media/job_documents/2612003/Contract_Review_2612003.pdf
+ERROR:django.request:Internal Server Error: /jobs/33/edit/
+Traceback (most recent call last):
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 60, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 60, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\views.py", line 493, in job_edit
+    save_to_documents(job, review)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\contract_pdf.py", line 88, in save_to_documents
+    document.file.save(f"Contract_Review_{job.job_number}.pdf", ContentFile(build_pdf(review)), save=True)
+                                                                            ~~~~~~~~~^^^^^^^^
+  File "C:\Projects\Calibration_Software_new\labsystem\labmanager\contract_pdf.py", line 20, in build_pdf
+    data = review.data
+           ^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'data'
+^C======================================== 
+Started: Wed 12/23/2026 16:29:39.37 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 3
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 2
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:waitress.queue:Task queue depth is 1
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:waitress.queue:Task queue depth is 1
+======================================== 
+Started: Fri 12/25/2026 11:49:18.38 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+======================================== 
+Started: Fri 12/25/2026 15:25:06.94 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+^C======================================== 
+Started: Fri 12/25/2026 17:36:27.83 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+======================================== 
+Started: Fri 12/25/2026 17:39:09.72 
+INFO:waitress:Serving on http://0.0.0.0:8010
+WARNING:django.request:Not Found: /favicon.ico
+WARNING:django.request:Not Found: /favicon.ico
+======================================== 
+Started: Mon 12/28/2026 11:03:42.42 
+INFO:waitress:Serving on http://0.0.0.0:8010
